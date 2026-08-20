@@ -267,12 +267,12 @@
 // z Power Automate (Instrukcja_Wdrozenia_Rejestr_M365.md), jeśli w
 // przyszłości dostęp administracyjny do Microsoft 365 się odblokuje —
 // wystarczy podmienić tylko ten jeden adres.
-const CONFIG_REGISTER_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyHN-TyavWvlNyDjBzoIVV-TC3EsSheG6mmEkRmrhnrbYQj1mssAYD0WXwBh6nTH5_C/exec';
+const CONFIG_REGISTER_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxOZsFhpT12xVITI0W3AhErN4yDuOw6U9FB4TY_o865ojzg5YS_x7gxtDraQkJgjK0s/exec';
 // Nazwa marki/lokalizacji tej KONKRETNEJ kopii pliku — każda lokalizacja ma
 // swój własny arkusz + wdrożenie Apps Script (patrz instrukcja), więc każda
 // kopia tego pliku HTML powinna mieć tu wpisaną swoją nazwę, żeby na
 // telefonie było jasne, do którego rejestru trafiają dane.
-const CONFIG_LOCATION_LABEL = 'Omoda Zielona Góra';
+const CONFIG_LOCATION_LABEL = 'SKODA Zielona Góra';
 const DEFAULT_VEHICLES = ['TEST'];
 
 // type:
